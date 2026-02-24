@@ -1,0 +1,53 @@
+/* Reset */
+* {
+    margin:0 ;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Body */
+body {
+    font-family: Arial, sans-serif;
+    background-color: blanchedalmond; /* Page background */
+    color: red;
+    text-align: center;
+}
+
+/* Header */
+header {
+    margin-top: 50px;
+}
+
+header h1 {
+    color: #0a1f44; /* Blue-black color */
+}
+
+/* Score (text + number together) */
+section p {
+    position: absolute;
+    top: 20px;
+    left: 20px;
+    font-size: 20px;
+    font-weight: bold;
+}
+
+/* Main layout */
+main {
+    margin-top: 20px;
+}
+
+/* Canvas */
+canvas {
+    width: 100%;
+    height: 400px;
+    background-color: #1e90ff; /* Blue canvas */
+    display: block;
+}
+
+/* Buttons */
+button {
+    padding: 8px 15px;
+    margin: 10px;
+    font-size: 16px;
+    cursor: pointer;
+}
